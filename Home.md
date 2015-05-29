@@ -4,7 +4,7 @@ Strongback offers the following features:
 
 * **Testable** - Test more of your robot code on development machines without requiring any real robot hardware.
 * **Simple API** - Uses powerful language features of Java 8 to reduce and simplify code while retaining flexibility.
-* **Useful frameworks** - Strongback offers several separate frameworks that you can mix and match in your robot code and in your tests. Use what you want, and nothing more. All can be set up with just a few lines of code.
+* **Useful frameworks** - Strongback offers several separate frameworks that you can mix and match in your robot code and in your tests. Use what you want, and nothing more. Set up all of them with just a few lines of code.
 * **Uses WPILib** - Uses the WPILib classes underneath for safety and consistency.
 
 _**NOTE: We're just getting started, so stay tuned. We've not yet released any code, so it's not quite usable as it is. We're working hard to create our first release.**_
