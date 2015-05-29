@@ -40,6 +40,11 @@ The following are the higher-level abstractions that represent slightly more com
 * [PowerPanel](https://github.com/strongback/strongback-java/blob/master/strongback/src/main/java/org/strongback/components/PowerPanel.java) - An abstraction of the sensors on the [Power Distribution Panel](http://wpilib.screenstepslive.com/s/4485/m/24166/l/144968-2015-frc-control-system-hardware-overview).
 * [SolenoidWithPosition](https://github.com/strongback/strongback-java/blob/master/strongback/src/main/java/org/strongback/components/SolenoidWithPosition.java) - A [Solenoid](https://github.com/strongback/strongback-java/blob/master/strongback/src/main/java/org/strongback/components/Solenoid.java) that can determine its position. Typically this would be used to represent a pneumatic solenoid with one or two magnetic reed switches.
 
+Strongback also provides several abstractions for human interface components:
+* [Gamepad](https://github.com/strongback/strongback-java/blob/master/strongback/src/main/java/org/strongback/components/ui/Gamepad.java) - Represents an Xbox-like controller, such as the Logitech DualAction or F310 gamepads.
+* [InputDevice](https://github.com/strongback/strongback-java/blob/master/strongback/src/main/java/org/strongback/components/ui/InputDevice.java) - A simple collection of axes and buttons, such as a generic input device connected to the DriverStation.
+* [FlightStick](https://github.com/strongback/strongback-java/blob/master/strongback/src/main/java/org/strongback/components/ui/FlightStick.java) - A type of [input device](https://github.com/strongback/strongback-java/blob/master/strongback/src/main/java/org/strongback/components/ui/InputDevice.java) consisting of a joystick with twist and throttle, such as the Logitech Attack 3D or Microsoft SideWinder flight sticks.
+
 Strongback provides implementations of these that use [WPILib hardware classes](https://github.com/strongback/strongback-java/blob/master/strongback/src/main/java/org/strongback/hardware/Hardware.java) that can be used on the robot as well as [mock implementations](https://github.com/strongback/strongback-java/blob/master/strongback-testing/src/main/java/org/strongback/mock/Mock.java) that can be [[used in testing|Testing robot code]].
 
 ### Execution framework
