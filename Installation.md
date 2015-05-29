@@ -73,4 +73,4 @@ In Eclipse, create a new Java project:
 1. In the **New Classpath Variable Entry** dialog click the `strongback-testing` variable, and click **OK** to dismiss the **New Classpath Variable Entry** dialog box.
 1. Click **Finish** to complete the project.
 
-You can now create new unit tests in this project, and they can use any of the Strongback testing classes. See [[Robot Tests]] for more information.
+You can now create new unit tests in this project, and they can use any of the Strongback testing classes. See [[Testing Robot Code]] for more information.
