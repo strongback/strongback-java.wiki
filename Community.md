@@ -1,0 +1,25 @@
+The Strongback project is operated as a community-centric open source project. Although founded by [FRC Team 4931](http://evilletech.com), we hope that many teams want to use Strongback and contribute to our community. Everyone is welcome in our community. 
+
+## Conduct
+
+Strongback is dedicated to providing a harassment-free community for everyone, regardless of gender, sexual orientation, disability, physical appearance, race, religion, or tabs vs spaces preference. We do not tolerate harassment of community members in any form. Harassment includes offensive verbal comments, sexual images, deliberate intimidation, stalking, sustained disruption, and inappropriate physical contact, and unwelcome sexual attention. Community members asked to stop any harassing behavior are expected to comply immediately.
+
+## Contribute
+
+You can contribute to Strongback by using it, asking or answering questions, reporting problems, writing documentation, fixing bugs, discussing plans, and developing new features.
+
+To participate in any capacity, please join our project mailing lists.
+
+* [User group](http://groups.google.com/group/strongback) - Join this if you want to ask a question about Strongback. You can read and search it without signing up.
+* [Developer group](http://groups.google.com/group/strongback-dev) - Join this if you want to discuss development, features, functionality, design, or architecture.
+
+You may also consider following [@strongbacklib](http://twitter.com/strongbacklib) on Twitter.
+
+## Code
+
+All Strongback code is hosted in our [GitHub repositories](http://github.com/strongback). Have a look, get the latest code and build it locally, or Learn how to contribute code Strongback's coding conventions
+
+
+## Share
+
+Talk about the Strongback community, write a blog post, or tweet about it using the `#StrongbackLib` hashtag!
