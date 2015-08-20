@@ -18,10 +18,13 @@ If you have any questions about Strongback, ask the community on our mailing lis
 Yes, we welcome anyone that wants to help out. You can [contribute](/community) by using Strongback, asking or answering questions, reporting problems, writing documentation, fixing bugs, discussing plans, and developing new features.
 
 ### Who's behind the project?
-The Strongback open source software project is a collaboration of several FIRST robotics teams. The original concept and codebase were donated by [Edwardsville Technologies (Team 4931)](http://evilletech.com), but other teams quickly helped to improve the design, test the code, create the website and documentation, and get Strongback to the point it is today. Any FRC team can [join us]().
+The Strongback open source software project is a collaboration of several FIRST robotics teams. The original concept and codebase were donated by [Edwardsville Technologies (Team 4931)](http://evilletech.com), but we're hoping other teams quickly help to improve the design, test the code, and finish the website and documentation. Any FRC team can [[join us|Community]].
 
-### What's with the name *strongback*?
-A [strongback](http://en.wikipedia.org/wiki/Strongback) is a beam or girder used as a secondary support structure. In shipbuilding, it's a structure upon which the inverted hulls of a ship are mounted during initial fabrication. In aerospace, it's the ground structure that supports a rocket and helps to raise it into a vertical launch position. We thought it kinda fit.
+### What's with the name "Strongback"?
+A _[strongback](http://en.wikipedia.org/wiki/Strongback)_ is a beam or girder used as a secondary support structure. In shipbuilding, it's a structure upon which the inverted hulls of a ship are mounted during initial fabrication. In aerospace, it's the ground structure that supports a rocket and helps to raise it into a vertical launch position. Coming back to FIRST Robotics Competition, we're hoping that Strongback provides a strong foundation upon which many teams can developer their robot codebase.
+
+### Why the logo?
+We thought "Strongback" and "silverback" were somewhat similar, so we just went with it.
 
 ### What is FIRST?
 [FIRST](http://usfirst.org), or *For Inspiration and Recognition of Science and Technology*, was founded in 1989 by inventor [Dean Kaman](http://www.dekaresearch.com/founder.shtml) to inspire young people to be science and technology leaders. FIRST programs engage students in exciting mentor-based programs that inspire students and help them learn science, engineering, and technology skills, to be innovative, and to foster self-confidence, communication, and leadership skills the students will use throughout their careers. FIRST has [four robotic competition programs](http://www.usfirst.org/roboticsprograms/): Junior FIRST Lego League for ages 6-9, FIRST Lego League for ages 9-14, FIRST Tech Challenge for ages 12-18, and FIRST Robotics Competition for ages 14-18.
