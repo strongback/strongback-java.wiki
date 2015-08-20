@@ -1,4 +1,4 @@
-Strongback is a new open source software library that makes your robot code lighter and stronger. You use it along with the WPILib library on your FIRST Robotics Competition robot's RoboRIO, but Strongback's APIs and functionality mean you need less code to do more. Plus, Strongback makes it easier for you to test your code without robot hardware and can record real-time data while you operate your robot for later post-processing.
+Strongback is a new open source software library that makes your robot code lighter and stronger. You use it along with the [WPILib library](https://wpilib.screenstepslive.com/s/4485/m/13809) on your [FIRST Robotics Competition](http://www.usfirst.org/roboticsprograms/frc) robot's RoboRIO, but Strongback's APIs and functionality mean you need less code to do more. Plus, Strongback makes it easier for you to test your code without robot hardware and can record real-time data while you operate your robot for later post-processing.
 
 Strongback offers the following features:
 
@@ -82,3 +82,7 @@ Strongback provides an improved, simplified, and testable command framework that
 Strongback has a very simple and easy to use logging framework, and it uses it to record messages at various levels of interest (e.g., error, warning, informational, debug, and trace). Configure Strongback to use a specific level, and only those messages at that level and above are output; any messages at more detailed levels are dropped. Your robot code can also use the logging system.
 
 By default it will write to `System.out` and `System.err`, but you can configure writing to the JDK log system. You can even implement your own logger mechanism and have Strongback use it.
+
+### Releases
+
+We've not yet released any code yet. In fact, we've just launched in mid August 2015 and are looking for FRC students and mentors to [contribute](https://github.com/strongback/strongback-java/wiki/Community).
