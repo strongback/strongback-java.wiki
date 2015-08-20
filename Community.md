@@ -19,6 +19,9 @@ You may also consider following [@strongbacklib](http://twitter.com/strongbackli
 
 All Strongback code is hosted in our [GitHub repositories](http://github.com/strongback). Have a look, get the latest code and build it locally, or Learn how to contribute code Strongback's coding conventions
 
+## Website
+
+Our [website](http://strongback.org) is under construction and will be available soon. Hopefully we can whip it into some decent initial state that is publishable and then easy for others to contribute to documentation or website design.
 
 ## Share
 
