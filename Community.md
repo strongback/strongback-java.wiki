@@ -19,9 +19,9 @@ You may also consider following [@strongbacklib](http://twitter.com/strongbackli
 
 All Strongback code is hosted in our [GitHub repositories](http://github.com/strongback). Have a look, get the latest code and build it locally, or Learn how to contribute code Strongback's coding conventions
 
-## Robot hardware
+## Physical test platforms
 
-We'd like to open source the designs for a series of hardware bench tests that will help us test Strongback. The idea is that we'd publish specifications and CAD drawings for each test platform, and then also open source the test code for each platform. FRC teams could volunteer to build those physical test platforms, download and install the code on the platform, run the test code, and report the results as well as file any issues. The Strongback community could collectively complete a significant amount of testing and verification for each release, making Strongback that much better for FRC teams to use on their competition robots.
+We'd like to open source the designs for a series of hardware bench tests that will help us test Strongback. The idea is that we'd publish specifications and CAD drawings for each test platform, and then also open source the test code for each platform. Multiple FRC teams could volunteer to build one or several physical test platforms, download and install the appropriate test code on the platform, run the tests, and report the results and any problems or issues. Using this approach, the whole Strongback community can band together to significantly test and verify each release, and make Strongback that much better for FRC teams to use on their competition robots.
 
 ## Website
 
