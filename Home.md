@@ -7,6 +7,10 @@ Strongback offers the following features:
 * **Useful frameworks** - Strongback offers several separate frameworks that you can mix and match in your robot code and in your tests. Use what you want, and nothing more. Set up all of them with just a few lines of code.
 * **Uses WPILib** - Uses the WPILib classes underneath for safety and consistency.
 
+### Users Manual
+
+Check out our new [Using Strongback](https://www.gitbook.com/book/strongback/using-strongback/welcome) online book. It's chocked full of descriptions, details, and example code.
+
 ### Hardware abstractions
 
 Strongback provides abstract interfaces for common actuators, sensors, user controls, and other devices. This makes your subsystems simpler and more focused. The component interfaces also allow your robot to create hardware implementations on the real robot, and your tests to create mock implementations so you can test more without the robot hardware.
