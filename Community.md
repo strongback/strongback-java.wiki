@@ -29,4 +29,4 @@ Our [website](http://strongback.org) is under construction and will be available
 
 ## Share
 
-Talk about the Strongback community, write a blog post, or tweet about it using the `#StrongbackLib` hashtag!
+Talk about the Strongback community, write a blog post, or tweet about it using the `#StrongbackLib` hashtag or mentioning @StrongbackLib in your tweets!
