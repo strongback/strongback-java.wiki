@@ -9,7 +9,7 @@ Strongback offers the following features:
 
 ### Users Manual
 
-Check out our new [Using Strongback](https://www.gitbook.com/book/strongback/using-strongback/welcome) online book. It's chocked full of descriptions, details, and example code.
+Check out our new [Using Strongback](https://www.gitbook.com/book/strongback/using-strongback/) online book. It's chocked full of descriptions, details, and example code.
 
 ### Hardware abstractions
 
