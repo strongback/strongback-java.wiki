@@ -87,4 +87,7 @@ By default it will write to `System.out` and `System.err`, but you can configure
 
 ### Releases
 
-We've not yet released any code yet. In fact, we've just launched in mid August 2015 and are looking for FRC students and mentors to [contribute](https://github.com/strongback/strongback-java/wiki/Community).
+We've released 1.0.0! Read our [Using Strongback](https://strongback.gitbooks.io/using-strongback/content/getting_started.html) online book to find out more. Its [Getting Started](https://strongback.gitbooks.io/using-strongback/content/getting_started.html) chapter shows you how to download, install, and start using Strongback.
+
+### Contribute
+We are always looking for FRC students and mentors to use and help out the Strongback community. See our [Community wiki page](https://github.com/strongback/strongback-java/wiki/Community) for details.
