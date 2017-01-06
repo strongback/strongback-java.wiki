@@ -4,16 +4,20 @@ The Strongback project is operated as a community-centric open source project. A
 
 Strongback is dedicated to providing a harassment-free community for everyone, regardless of gender, sexual orientation, disability, physical appearance, race, religion, or tabs vs spaces preference. We do not tolerate harassment of community members in any form. Harassment includes offensive verbal comments, sexual images, deliberate intimidation, stalking, sustained disruption, and inappropriate physical contact, and unwelcome sexual attention. Community members asked to stop any harassing behavior are expected to comply immediately.
 
+## Follow us
+
+The best place to hear about new releases is by following [@strongbacklib](http://twitter.com/strongbacklib) on Twitter.
+
 ## Contribute
 
-You can contribute to Strongback by using it, asking or answering questions, reporting problems, writing documentation, fixing bugs, discussing plans, and developing new features.
+You can contribute to Strongback by using it, asking or answering questions, reporting problems, writing documentation, fixing bugs, discussing plans, and developing new features. 
 
-To participate in any capacity, please join our project mailing lists.
+To participate in any capacity or to simply follow along, please join one or both of these chat rooms:
 
-* [User group](http://groups.google.com/group/strongback) - Join this if you want to ask a question about Strongback. You can read and search it without signing up.
-* [Developer group](http://groups.google.com/group/strongback-dev) - Join this if you want to discuss development, features, functionality, design, or architecture.
+* [Users](https://gitter.im/strongback/users) - Join this if you want to ask a question about Strongback. 
+* [Developers](https://gitter.im/strongback/dev) - Join this if you want to discuss development, features, functionality, design, or architecture.
 
-You may also consider following [@strongbacklib](http://twitter.com/strongbacklib) on Twitter.
+You can read and search these rooms without signing up, but to post messages you'll need to sign in using a GitHub account. These rooms are “persistent chat rooms”, meaning that everyone can see and search the entire history of the chat rooms, so you don’t miss something when your not connected. You can access Gitter using your browser or any of Gitter's desktop and mobile applications, and you can even configure email notifications if you prefer that.
 
 ## Code
 
@@ -25,7 +29,7 @@ We'd like to open source the designs for a series of hardware bench tests that w
 
 ## Website
 
-Our [website](http://strongback.org) is under construction and will be available soon. Hopefully we can whip it into some decent initial state that is publishable and then easy for others to contribute to documentation or website design.
+Our [website](http://strongback.org) simply redirects to the Strongback GitHub community. At some point we hope to have an actual website that's easy for you to contribute to documentation or website design. Until then, we have our [Using Strongback](https://www.gitbook.com/book/strongback/using-strongback/details) online book, and we accept contributions and corrects to that as well.
 
 ## Share
 
